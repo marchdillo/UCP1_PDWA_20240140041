@@ -1,23 +1,63 @@
-<form>
-  <div class="mb-3">
-    <label for="exampleInputEmail1" class="form-label">Email address</label>
-    <input
-      type="email"
-      class="form-control"
-      id="exampleInputEmail1"
-      aria-describedby="emailHelp"
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar - Tech Community</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
     />
-    <div id="emailHelp" class="form-text">
-      Tolong diisi dengan email yang valid.
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-dark text-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary mb-4">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="./index.html">Tech Community</a>
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="./index.html">Home</a>
+          <a class="nav-link active" href="./form.html">Pendaftaran</a>
+          <a class="nav-link" href="./gallery.html">Multimedia</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container" style="max-width: 600px">
+      <h2 class="text-center text-info mb-4">Formulir Anggota Baru</h2>
+
+      <div class="card bg-secondary text-light p-4">
+        <form id="registrationForm" onsubmit="handleFormSubmit(event)">
+          <div class="mb-3">
+            <label for="name" class="form-label">Nama Lengkap</label>
+            <input type="text" class="form-control" id="name" required />
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" required />
+          </div>
+          <div class="mb-4">
+            <label for="interest" class="form-label">Bidang Minat</label>
+            <select class="form-select" id="interest" required>
+              <option value="">-- Pilih Minat --</option>
+              <option value="Cybersecurity / CTF">Cybersecurity / CTF</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Game Development">Game Development</option>
+            </select>
+          </div>
+          <div class="d-grid gap-2">
+            <button type="submit" class="btn btn-primary">
+              Daftar Sekarang
+            </button>
+            <a href="./index.html" class="btn btn-outline-light"
+              >Kembali ke Home</a
+            >
+          </div>
+        </form>
+      </div>
+
+      <div id="resultArea" class="mt-4"></div>
     </div>
-  </div>
-  <div class="mb-3">
-    <label for="exampleInputPassword1" class="form-label">Password</label>
-    <input type="password" class="form-control" id="exampleInputPassword1" />
-  </div>
-  <div class="mb-3 form-check">
-    <input type="checkbox" class="form-check-input" id="exampleCheck1" />
-    <label class="form-check-label" for="exampleCheck1">saya bersedia untuk bergabung</label>
-  </div>
-  <button type="submit" class="btn btn-primary">Submit</button>
-</form>
+
+    <script src="script.js"></script>
+  </body>
+</html>

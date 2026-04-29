@@ -1,0 +1,71 @@
+/* Kustomisasi Font Dasar */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212 !important;
+}
+
+/* Kustomisasi Navbar */
+.navbar {
+  border-bottom: 2px solid #0dcaf0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #0dcaf0 !important;
+}
+
+/* Efek Hover Animasi pada Card / Kotak */
+.card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  border: 1px solid #333 !important;
+  background-color: #1e1e1e !important;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(13, 202, 240, 0.2);
+  border-color: #0dcaf0 !important;
+}
+
+/* Kustomisasi Tabel Anggota */
+table th {
+  color: #0dcaf0 !important;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* Kustomisasi Input Form */
+.form-control,
+.form-select {
+  background-color: #2b2b2b !important;
+  color: #fff !important;
+  border: 1px solid #444 !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0dcaf0 !important;
+  box-shadow: 0 0 8px rgba(13, 202, 240, 0.5) !important;
+}
+
+/* Kustomisasi Gambar di Galeri */
+#galleryImage {
+  transition: opacity 0.4s ease-in-out;
+  border: 2px solid #444;
+}
+
+#galleryImage:hover {
+  border-color: #0dcaf0;
+}
